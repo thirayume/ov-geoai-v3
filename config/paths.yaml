@@ -1,0 +1,73 @@
+# ═════════════════════════════════════════════════════════════════════════════
+# OV-GeoAI-v3 Path Configuration
+# Default root: M:/My Drive/WeatherStation
+# Override via environment variables:
+#   OV_WEATHER_ROOT   -> base WeatherStation directory
+#   OV_TAMBON_GEOJSON -> optional external Tambon GeoJSON/GPKG override
+# ═════════════════════════════════════════════════════════════════════════════
+
+weather_root: "M:/My Drive/WeatherStation"
+project_root: "M:/My Drive/WeatherStation/OV-GeoAI-v3"
+
+# ── Sibling V1 & V2 repositories (read-only) ─────────────────────────────────
+v1_root: "M:/My Drive/WeatherStation/OV-Climate-Thesis"
+v2_root: "M:/My Drive/WeatherStation/OV-AI-v2"
+
+v1_assets:
+  prevalence_points:     "data/processed/prevalence/OV_prevalence_points_2009_2014_2019.csv"
+  field_survey:          "data/raw/field/Environmental_Field_Survey.csv"
+  tmd_province_monthly:  "data/processed/climate/TMD_province_monthly.csv"
+  baseline_climate:      "data/processed/climate/baseline_province_monthly_full.csv"
+  future_climate:        "data/processed/climate/future_climate_province_monthly.csv"
+  province_centroids:    "data/processed/climate/province_centroids.csv"
+  ode_equilibrium:       "tables/ODE_province_equilibrium.csv"
+  kt_province_annual:    "tables/KT_province_annual_all_scenarios.csv"
+  lab_dir:               "data/raw/lab"
+  cmip6_root:            "data/raw/climate/WorldClim"
+  cmip6_gcms:
+    - "MRI-ESM2-0"
+    - "MIROC6"
+    - "BCC-CSM2-MR"
+
+v2_assets:
+  prevalence_complete:   "data/processed/prevalence_complete.csv"
+  feature_matrix_master: "data/processed/feature_matrix_master.parquet"
+
+# ── Spatial boundaries & environmental rasters (read-only) ───────────────────
+spatial_root: "M:/My Drive/WeatherStation/THA_adm"
+spatial:
+  adm3_shp:     "THA_adm3.shp"
+  adm1_shp:     "THA_adm1.shp"
+  elevation:    "Vector/elevation_thailand.tif"
+  landcover:    "Vector/THA_cov_tif/THA_cov.tif"
+  water_all:    "Vector/water_all.shp"
+  water_lines:  "Vector/THA_wat/THA_water_lines_dcw.shp"
+  water_areas:  "Vector/THA_wat/THA_water_areas_dcw.shp"
+
+# ── High-resolution & historical WorldClim archives (read-only) ──────────────
+worldclim_root:  "M:/My Drive/WeatherStation/WorldClim"
+xworldclim_root: "M:/My Drive/WeatherStation/xWorldClim"
+worldclim:
+  climate_30sec:  "climate/30sec"
+  climate_2_5min: "climate/2.5min"
+  monthly:        "monthly"
+xworldclim:
+  tmin: "tmin"
+  tmax: "tmax"
+  prec: "prec"
+
+# ── V3 outputs (relative to project_root) ────────────────────────────────────
+outputs:
+  data_processed:              "data/processed"
+  data_forecasts:              "data/forecasts"
+  tambon_static:               "data/processed/tambon_static_5926.parquet"
+  tambon_graph:                "data/processed/tambon_graph.npz"
+  historical_climate:          "data/processed/historical_climate_1951_2024.parquet"
+  cmip6_province_projections:  "data/processed/cmip6_province_projections.parquet"
+  cmip6_tambon_projections:    "data/processed/cmip6_tambon_projections.parquet"
+  weather_daily_anchors:       "data/processed/weather_daily_anchors.parquet"
+  lab_thermal_params:          "data/processed/lab_thermal_params.json"
+  tambon_snail_sdm:            "data/processed/tambon_snail_sdm.parquet"
+  models_artifacts:            "models/artifacts"
+  models_metrics:              "models/metrics"
+  reports_dir:                 "reports"

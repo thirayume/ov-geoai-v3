@@ -1,0 +1,8 @@
+parameter,model_form,n_obs,n_temps,r2,rmse,params_json,notes
+snail_mortality,exp_mortality,3154,7,0.9605,0.011479,"{""t_ref"": 28.0, ""a"": 0.001071, ""b"": 0.426923, ""a_zero"": 6.888777669565288e-09}",Fitted on all N_alive > 0 daily trajectory rows (fixes V1 -log(0)=Inf bug).
+snail_infection_fs,briere_normalized_28C,7,7,0.6462,0.00302,"{""c"": 4.918957978710804e-06, ""t0"": 15.8, ""tm"": 46.0, ""t_ref"": 28.0, ""briere_at_28"": 0.00712897722197482}",
+snail_aestivation,dual_logistic,19,19,0.974,0.0568,"{""water_temp"": {""k_high"": 1.9413, ""t50_high"": 28.103, ""r2_high"": 0.9525, ""rmse_high"": 0.0827, ""k_low"": 0.8966, ""t50_low"": 19.1666, ""r2_low"": 0.9833, ""rmse_low"": 0.0457}, ""air_temp"": {""k_high"": 1.1897, ""t50_high"": 30.0742, ""r2_high"": 0.9586, ""rmse_high"": 0.0772, ""k_low"": 0.7731, ""t50_low"": 20.053, ""r2_low"": 0.9894, ""rmse_low"": 0.0364}}",Separates Response_domain High (heat aestivation) and Low (cold torpor); fits both water and air temp.
+snail_hatching,gaussian_tpc,1888,7,-2.8776,0.0148,"{""h_max"": 0.05, ""t_opt"": 16.0, ""sigma"": 6.0}",
+snail_recruitment_agdd,agdd_thermal_recruitment,349,17,-3.4476,0.4848,"{""tb_c"": 16.0, ""agdd_onset_c_days"": 142.95, ""agdd_peak_c_days"": 1831.75, ""peak_count_f1"": 34.0, ""mean_count_f1"": 6.192, ""tavg_opt_c"": 30.214, ""tavg_sd_c"": 3.447}",
+fish_infection,briere,200,4,0.6205,0.025822,"{""k"": 5.258323431278097e-05, ""t0"": 15.0867, ""tm"": 44.0}",Excluded 25 C uninfected control group before Briere fitting.
+fish_mortality,u_shaped_mortality,133,5,0.9961,0.008975,"{""mu_min"": 0.091334, ""c_cold"": 0.003353, ""c_hot"": 0.001775, ""t_opt"": 26.6113, ""mu_f_ref_28"": 0.094756}",Normalized by mu_f_ref_28 in coupled ODE to scale wild Cyprinid mortality (1/365 d^-1).

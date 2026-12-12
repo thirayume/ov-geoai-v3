@@ -1,0 +1,182 @@
+# ═════════════════════════════════════════════════════════════════════════════
+# OV-GeoAI-v3 Multi-Host Biological & Ecological Species Configuration
+# Covers 3 Bithynia snail first-intermediate-host taxa (Bsg, Bf, Bss),
+# Cyprinid fish second-intermediate hosts, and Human definitive host + MDA.
+# ═════════════════════════════════════════════════════════════════════════════
+
+disease:
+  id: "ov_v3"
+  name: "Opisthorchis viverrini"
+  hosts: ["Bsg", "Bf", "Bss", "fish", "human"]
+
+# ── First intermediate hosts: 3 Bithynia taxa ────────────────────────────────
+species:
+  Bsg:
+    name: "Bithynia siamensis goniomphalos"
+    short_name: "Bsg"
+    description: "Primary endemic vector across Northeast Thailand (Isan) & Mekong-Chi-Mun floodplains; salt/drought-tolerant via aestivation."
+    regions_primary: ["Northeast"]
+    basins_primary: ["Chi", "Mun", "Mekong"]
+    thermal:
+      T_opt: 29.5
+      T_min: 11.0
+      T_max: 40.5
+      delta_T_opt_from_Bsg: 0.0
+      mortality_scale: 1.0
+      aestivation_T_thresh: 32.5
+      aestivation_rain_thresh_mm: 35.0
+      aestivation_steepness: 0.45
+      agdd_T_base: 16.0
+    niche_priors:
+      elevation_opt_m: 150.0
+      elevation_sd_m: 110.0
+      elevation_max_m: 450.0
+      salinity_opt_ppt: 0.20
+      salinity_sd_ppt: 0.35
+      salinity_max_ppt: 2.50
+      ph_opt: 7.4
+      ph_tol: 1.4
+      tmean_opt_c: 27.5
+      tmean_sd_c: 2.8
+      prec_annual_opt_mm: 1350.0
+      prec_annual_sd_mm: 450.0
+      dist_water_max_km: 8.0
+      wetland_pref: 0.85
+      flow_preference: "lentic_paddy_reservoir"
+      region_weights:
+        Northeast: 1.00
+        North: 0.25
+        Central: 0.30
+        East: 0.35
+        West: 0.20
+        South: 0.35
+    transmission_weight: 1.00
+    sdm_empirical_weight: 0.55
+
+  Bf:
+    name: "Bithynia funiculata"
+    short_name: "Bf"
+    description: "Northern Thailand highland/valley vector; prefers cooler, well-oxygenated flowing streams and upland irrigation channels."
+    regions_primary: ["North"]
+    basins_primary: ["Ping", "Wang", "Nan", "Yom"]
+    thermal:
+      T_opt: 26.5
+      T_min: 9.5
+      T_max: 37.5
+      delta_T_opt_from_Bsg: -3.0
+      mortality_scale: 1.15
+      aestivation_T_thresh: 30.5
+      aestivation_rain_thresh_mm: 45.0
+      aestivation_steepness: 0.50
+      agdd_T_base: 14.5
+    niche_priors:
+      elevation_opt_m: 380.0
+      elevation_sd_m: 220.0
+      elevation_max_m: 1200.0
+      salinity_opt_ppt: 0.04
+      salinity_sd_ppt: 0.08
+      salinity_max_ppt: 0.40
+      ph_opt: 7.2
+      ph_tol: 1.1
+      tmean_opt_c: 24.5
+      tmean_sd_c: 2.5
+      prec_annual_opt_mm: 1250.0
+      prec_annual_sd_mm: 350.0
+      dist_water_max_km: 6.0
+      wetland_pref: 0.65
+      flow_preference: "lotic_upland_stream"
+      region_weights:
+        North: 1.00
+        Northeast: 0.15
+        West: 0.45
+        Central: 0.15
+        East: 0.10
+        South: 0.05
+    transmission_weight: 0.85
+    sdm_empirical_weight: 0.45
+
+  Bss:
+    name: "Bithynia siamensis siamensis"
+    short_name: "Bss"
+    description: "Central plains, lower North, and Southern Thailand wetland/canal vector; thrives in warm, humid lowland waterways."
+    regions_primary: ["Central", "East", "South"]
+    basins_primary: ["ChaoPhraya_Other", "Yom", "Nan"]
+    thermal:
+      T_opt: 28.5
+      T_min: 11.5
+      T_max: 39.5
+      delta_T_opt_from_Bsg: -1.0
+      mortality_scale: 1.05
+      aestivation_T_thresh: 32.0
+      aestivation_rain_thresh_mm: 40.0
+      aestivation_steepness: 0.40
+      agdd_T_base: 16.0
+    niche_priors:
+      elevation_opt_m: 60.0
+      elevation_sd_m: 140.0
+      elevation_max_m: 500.0
+      salinity_opt_ppt: 0.18
+      salinity_sd_ppt: 0.35
+      salinity_max_ppt: 2.00
+      ph_opt: 6.9
+      ph_tol: 1.4
+      tmean_opt_c: 27.8
+      tmean_sd_c: 2.5
+      prec_annual_opt_mm: 1550.0
+      prec_annual_sd_mm: 600.0
+      dist_water_max_km: 6.0
+      wetland_pref: 0.80
+      flow_preference: "lowland_canal_wetland"
+      region_weights:
+        Central: 1.00
+        East: 0.75
+        South: 0.70
+        West: 0.65
+        North: 0.45
+        Northeast: 0.20
+    transmission_weight: 0.80
+    sdm_empirical_weight: 0.50
+
+# ── Second intermediate host: Cyprinid fish ──────────────────────────────────
+fish:
+  name: "Cyprinidae (freshwater cyprinid fish)"
+  thermal:
+    T_opt: 28.5
+    T_min: 10.0
+    T_max: 41.0
+    beta_sf_briere_k: 4.63e-6
+    beta_sf_scale: 1.50
+    mu_f_daily_base: 0.00274   # ~1 / 365 day^-1
+    mu_f_temp_slope: 0.035
+    T_ref: 28.0
+  wetland_connectivity_weight: 0.30
+
+# ── Definitive host: Human + Mass Drug Administration (MDA) ──────────────────
+human:
+  name: "Homo sapiens"
+  beta_fh_daily_base: 0.0020     # fish-to-human transmission rate (day^-1)
+  beta_hs0_daily_base: 0.0060    # human-to-snail baseline rate (day^-1)
+  gamma_h_daily: 0.000274        # natural clearance ~1 / (10 * 365) day^-1
+  mu_h_daily: 0.0000391          # demographic turnover ~1 / (70 * 365) day^-1
+  regional_raw_fish_multiplier:
+    Northeast: 1.35
+    North: 0.95
+    Central: 0.35
+    East: 0.30
+    West: 0.15
+    South: 0.015   # Near-zero raw freshwater cyprinid fish consumption in Southern Thailand (MoPH/CASCAP)
+  mda:
+    drug: "Praziquantel"
+    praziquantel_efficacy: 0.92
+    default_coverage: 0.0
+    max_coverage: 0.95
+    clearance_boost_per_coverage: 0.0085  # additional effective daily clearance under sustained MDA
+    reinfection_half_life_days: 180.0
+
+# ── Risk classification thresholds (on predicted Ih / combined risk index) ───
+risk_thresholds:
+  "Very High": 0.25
+  "High":      0.15
+  "Moderate":  0.08
+  "Low":       0.02
+  # below 0.02 -> "Very Low"

@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\caption{Laboratory Thermal Response Calibration Parameters (Bithynia and Cyprinid Fish)}
+\label{tab:lab_calibration}
+\begin{tabular}{lrrrrrrr}
+\hline
+parameter & model\_form & n\_obs & n\_temps & r2 & rmse & params\_json & notes \\
+\hline
+snail\_mortality & exp\_mortality & 3154 & 7 & 0.9605 & 0.0115 & {"t\_ref": 28.0, "a": 0.001071, "b": 0.426923, "a\_zero": 6.888777669565288e-09} & Fitted on all N\_alive > 0 daily trajectory rows (fixes V1 -log(0)=Inf bug). \\
+snail\_infection\_fs & briere\_normalized\_28C & 7 & 7 & 0.6462 & 0.0030 & {"c": 4.918957978710804e-06, "t0": 15.8, "tm": 46.0, "t\_ref": 28.0, "briere\_at\_28": 0.00712897722197482} & -- \\
+snail\_aestivation & dual\_logistic & 19 & 19 & 0.9740 & 0.0568 & {"water\_temp": {"k\_high": 1.9413, "t50\_high": 28.103, "r2\_high": 0.9525, "rmse\_high": 0.0827, "k\_low": 0.8966, "t50\_low": 19.1666, "r2\_low": 0.9833, "rmse\_low": 0.0457}, "air\_temp": {"k\_high": 1.1897, "t50\_high": 30.0742, "r2\_high": 0.9586, "rmse\_high": 0.0772, "k\_low": 0.7731, "t50\_low": 20.053, "r2\_low": 0.9894, "rmse\_low": 0.0364}} & Separates Response\_domain High (heat aestivation) and Low (cold torpor); fits both water and air temp. \\
+snail\_hatching & gaussian\_tpc & 1888 & 7 & -2.8776 & 0.0148 & {"h\_max": 0.05, "t\_opt": 16.0, "sigma": 6.0} & -- \\
+snail\_recruitment\_agdd & agdd\_thermal\_recruitment & 349 & 17 & -3.4476 & 0.4848 & {"tb\_c": 16.0, "agdd\_onset\_c\_days": 142.95, "agdd\_peak\_c\_days": 1831.75, "peak\_count\_f1": 34.0, "mean\_count\_f1": 6.192, "tavg\_opt\_c": 30.214, "tavg\_sd\_c": 3.447} & -- \\
+fish\_infection & briere & 200 & 4 & 0.6205 & 0.0258 & {"k": 5.258323431278097e-05, "t0": 15.0867, "tm": 44.0} & Excluded 25 C uninfected control group before Briere fitting. \\
+fish\_mortality & u\_shaped\_mortality & 133 & 5 & 0.9961 & 0.0090 & {"mu\_min": 0.091334, "c\_cold": 0.003353, "c\_hot": 0.001775, "t\_opt": 26.6113, "mu\_f\_ref\_28": 0.094756} & Normalized by mu\_f\_ref\_28 in coupled ODE to scale wild Cyprinid mortality (1/365 d^-1). \\
+\hline
+\end{tabular}
+\end{table}

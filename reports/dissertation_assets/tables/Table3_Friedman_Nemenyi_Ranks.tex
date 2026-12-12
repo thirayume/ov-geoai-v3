@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\caption{Friedman Test and Nemenyi Average Ranks Across 72 Region-Horizon Blocks}
+\label{tab:friedman_ranks}
+\begin{tabular}{lrrrrrr}
+\hline
+model & family & avg\_rank & n\_blocks & friedman\_chi2 & friedman\_pvalue & nemenyi\_CD\_005 \\
+\hline
+M2b\_XGBoost & F2\_GBDT & 3.5417 & 72 & 268.8636 & 0.0000 & 1.5966 \\
+M2a\_LightGBM & F2\_GBDT & 3.5417 & 72 & 268.8636 & 0.0000 & 1.5966 \\
+M5\_PI\_GeoAI\_Ensemble & F5\_PhysicsInformed\_Ensemble & 3.6250 & 72 & 268.8636 & 0.0000 & 1.5966 \\
+M4\_RiverBasin\_STGNN & F4\_SpatiotemporalGNN & 4.7222 & 72 & 268.8636 & 0.0000 & 1.5966 \\
+M1\_SpatialGAM & F1\_Statistical\_GAM & 5.2361 & 72 & 268.8636 & 0.0000 & 1.5966 \\
+M2d\_RandomForest & F2b\_Bagging\_RF & 5.5139 & 72 & 268.8636 & 0.0000 & 1.5966 \\
+M2c\_CatBoost & F2\_GBDT & 5.8889 & 72 & 268.8636 & 0.0000 & 1.5966 \\
+M3a\_BiLSTM\_Attn & F3\_DeepSequence & 6.2361 & 72 & 268.8636 & 0.0000 & 1.5966 \\
+M3b\_DilatedTCN\_Transformer & F3\_DeepSequence & 6.6944 & 72 & 268.8636 & 0.0000 & 1.5966 \\
+M0\_CoupledODE & F0\_Mechanistic & 10.0000 & 72 & 268.8636 & 0.0000 & 1.5966 \\
+\hline
+\end{tabular}
+\end{table}

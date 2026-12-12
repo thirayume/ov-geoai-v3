@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+\centering
+\caption{Pairwise Diebold-Mariano Forecast Accuracy p-values (10 Models)}
+\label{tab:dm_pvalues}
+\begin{tabular}{lrrrrrrrrrr}
+\hline
+model & M0\_CoupledODE & M1\_SpatialGAM & M2a\_LightGBM & M2b\_XGBoost & M2c\_CatBoost & M2d\_RandomForest & M3a\_BiLSTM\_Attn & M3b\_DilatedTCN\_Transformer & M4\_RiverBasin\_STGNN & M5\_PI\_GeoAI\_Ensemble \\
+\hline
+M0\_CoupledODE & 1.0000 & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 0.0000 \\
+M1\_SpatialGAM & 0.0000 & 1.0000 & 0.0000 & 0.0000 & 0.0000 & 0.0086 & 0.0000 & 0.0000 & 0.3334 & 0.0000 \\
+M2a\_LightGBM & 0.0000 & 0.0000 & 1.0000 & 0.0000 & 0.1949 & 0.0003 & 0.0819 & 0.4969 & 0.0000 & 0.0000 \\
+M2b\_XGBoost & 0.0000 & 0.0000 & 0.0000 & 1.0000 & 0.0000 & 0.0000 & 0.0047 & 0.0001 & 0.0000 & 0.0000 \\
+M2c\_CatBoost & 0.0000 & 0.0000 & 0.1949 & 0.0000 & 1.0000 & 0.0000 & 0.0477 & 0.1688 & 0.0000 & 0.0000 \\
+M2d\_RandomForest & 0.0000 & 0.0086 & 0.0003 & 0.0000 & 0.0000 & 1.0000 & 0.0006 & 0.0009 & 0.0543 & 0.0000 \\
+M3a\_BiLSTM\_Attn & 0.0000 & 0.0000 & 0.0819 & 0.0047 & 0.0477 & 0.0006 & 1.0000 & 0.0199 & 0.0000 & 0.0000 \\
+M3b\_DilatedTCN\_Transformer & 0.0000 & 0.0000 & 0.4969 & 0.0001 & 0.1688 & 0.0009 & 0.0199 & 1.0000 & 0.0000 & 0.0000 \\
+M4\_RiverBasin\_STGNN & 0.0000 & 0.3334 & 0.0000 & 0.0000 & 0.0000 & 0.0543 & 0.0000 & 0.0000 & 1.0000 & 0.0000 \\
+M5\_PI\_GeoAI\_Ensemble & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 0.0000 & 1.0000 \\
+\hline
+\end{tabular}
+\end{table}

@@ -1,0 +1,34 @@
+# ═════════════════════════════════════════════════════════════════════════════
+# OV-GeoAI-v3 Surveillance Display & Regional Policy Configuration
+# =============================================================================
+# Managed strictly via configuration (NOT exposed as a UI toggle).
+#
+# Policy rules:
+#   1. Regions listed in `suppress_regions` remain suppressed on operational
+#      surveillance displays through `suppress_until_date` (YYYY-MM-DD).
+#   2. After `suppress_until_date`, suppressed regions become visible automatically
+#      when confirmed POIs are detected.
+#   3. Before `suppress_until_date`, if newly ingested raw field/clinical data
+#      (Human OV+, Bithynia cercariae+, or Cyprinid fish metacercariae+) reports
+#      a confirmed POI in a suppressed region, `unlock_mode: "surgical_poi"`
+#      automatically unlocks ONLY the affected province/district/tambon POIs.
+# ═════════════════════════════════════════════════════════════════════════════
+
+regional_display_policy:
+  suppress_regions:
+    - "South"
+  suppress_until_date: "2029-12-31"
+  auto_enable_on_poi_detection: true
+  unlock_mode: "surgical_poi"   # "surgical_poi" | "region_wide"
+  triggers:
+    min_human_ov_positive: 1
+    min_snail_ov_positive: 1
+    min_fish_ov_positive: 1
+  poi_registry_file: "data/ingested/detected_southern_pois.json"
+
+retrain_policy:
+  backup_before_retrain: true
+  backup_dir: "models/backups"
+  max_backups_retained: 10
+  quick_mode_flags: ["--fast"]
+  full_mode_flags: []

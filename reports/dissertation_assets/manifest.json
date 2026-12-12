@@ -1,0 +1,110 @@
+{
+  "generated_at": "2026-12-11T22:41:32",
+  "ref_date": "2026-12-11",
+  "dpi": 300,
+  "scenario": "SSP585",
+  "figures": [
+    {
+      "name": "Fig01_Lab_Thermal_Calibration_4panel",
+      "png": "M:\\My Drive\\WeatherStation\\OV-GeoAI-v3\\reports\\dissertation_assets\\figures\\Fig01_Lab_Thermal_Calibration_4panel.png",
+      "pdf": "M:\\My Drive\\WeatherStation\\OV-GeoAI-v3\\reports\\dissertation_assets\\figures\\Fig01_Lab_Thermal_Calibration_4panel.pdf"
+    },
+    {
+      "name": "Fig02_Three_Species_SDM_Thailand_3panel",
+      "png": "M:\\My Drive\\WeatherStation\\OV-GeoAI-v3\\reports\\dissertation_assets\\figures\\Fig02_Three_Species_SDM_Thailand_3panel.png",
+      "pdf": "M:\\My Drive\\WeatherStation\\OV-GeoAI-v3\\reports\\dissertation_assets\\figures\\Fig02_Three_Species_SDM_Thailand_3panel.pdf"
+    },
+    {
+      "name": "Fig03_Early_Warning_MultiHorizon_4panel",
+      "png": "M:\\My Drive\\WeatherStation\\OV-GeoAI-v3\\reports\\dissertation_assets\\figures\\Fig03_Early_Warning_MultiHorizon_4panel.png",
+      "pdf": "M:\\My Drive\\WeatherStation\\OV-GeoAI-v3\\reports\\dissertation_assets\\figures\\Fig03_Early_Warning_MultiHorizon_4panel.pdf"
+    },
+    {
+      "name": "Fig04_10Model_Benchmark_Comparison_4panel",
+      "png": "M:\\My Drive\\WeatherStation\\OV-GeoAI-v3\\reports\\dissertation_assets\\figures\\Fig04_10Model_Benchmark_Comparison_4panel.png",
+      "pdf": "M:\\My Drive\\WeatherStation\\OV-GeoAI-v3\\reports\\dissertation_assets\\figures\\Fig04_10Model_Benchmark_Comparison_4panel.pdf"
+    },
+    {
+      "name": "Fig05_Statistical_Tests_DM_Friedman_SHAP",
+      "png": "M:\\My Drive\\WeatherStation\\OV-GeoAI-v3\\reports\\dissertation_assets\\figures\\Fig05_Statistical_Tests_DM_Friedman_SHAP.png",
+      "pdf": "M:\\My Drive\\WeatherStation\\OV-GeoAI-v3\\reports\\dissertation_assets\\figures\\Fig05_Statistical_Tests_DM_Friedman_SHAP.pdf"
+    },
+    {
+      "name": "Fig06_CMIP6_Range_Shift_Migration_2020_2150",
+      "png": "M:\\My Drive\\WeatherStation\\OV-GeoAI-v3\\reports\\dissertation_assets\\figures\\Fig06_CMIP6_Range_Shift_Migration_2020_2150.png",
+      "pdf": "M:\\My Drive\\WeatherStation\\OV-GeoAI-v3\\reports\\dissertation_assets\\figures\\Fig06_CMIP6_Range_Shift_Migration_2020_2150.pdf"
+    },
+    {
+      "name": "Fig07_KKU_Weather_Station_Hourly_Diurnal",
+      "png": "M:\\My Drive\\WeatherStation\\OV-GeoAI-v3\\reports\\dissertation_assets\\figures\\Fig07_KKU_Weather_Station_Hourly_Diurnal.png",
+      "pdf": "M:\\My Drive\\WeatherStation\\OV-GeoAI-v3\\reports\\dissertation_assets\\figures\\Fig07_KKU_Weather_Station_Hourly_Diurnal.pdf"
+    },
+    {
+      "name": "Fig08_WhatIf_MDA_Warming_Sensitivity",
+      "png": "M:\\My Drive\\WeatherStation\\OV-GeoAI-v3\\reports\\dissertation_assets\\figures\\Fig08_WhatIf_MDA_Warming_Sensitivity.png",
+      "pdf": "M:\\My Drive\\WeatherStation\\OV-GeoAI-v3\\reports\\dissertation_assets\\figures\\Fig08_WhatIf_MDA_Warming_Sensitivity.pdf"
+    },
+    {
+      "name": "Fig09_Project84_CASCAP_Clinical_Cascade_2024_2026",
+      "png": "M:\\My Drive\\WeatherStation\\OV-GeoAI-v3\\reports\\dissertation_assets\\figures\\Fig09_Project84_CASCAP_Clinical_Cascade_2024_2026.png",
+      "pdf": "M:\\My Drive\\WeatherStation\\OV-GeoAI-v3\\reports\\dissertation_assets\\figures\\Fig09_Project84_CASCAP_Clinical_Cascade_2024_2026.pdf"
+    }
+  ],
+  "tables": [
+    {
+      "name": "Table1_10Model_Benchmark_Summary",
+      "csv": "M:\\My Drive\\WeatherStation\\OV-GeoAI-v3\\reports\\dissertation_assets\\tables\\Table1_10Model_Benchmark_Summary.csv",
+      "tex": "M:\\My Drive\\WeatherStation\\OV-GeoAI-v3\\reports\\dissertation_assets\\tables\\Table1_10Model_Benchmark_Summary.tex",
+      "rows": 10
+    },
+    {
+      "name": "Table2_Benchmark_By_Horizon",
+      "csv": "M:\\My Drive\\WeatherStation\\OV-GeoAI-v3\\reports\\dissertation_assets\\tables\\Table2_Benchmark_By_Horizon.csv",
+      "tex": "M:\\My Drive\\WeatherStation\\OV-GeoAI-v3\\reports\\dissertation_assets\\tables\\Table2_Benchmark_By_Horizon.tex",
+      "rows": 120
+    },
+    {
+      "name": "Table3_Friedman_Nemenyi_Ranks",
+      "csv": "M:\\My Drive\\WeatherStation\\OV-GeoAI-v3\\reports\\dissertation_assets\\tables\\Table3_Friedman_Nemenyi_Ranks.csv",
+      "tex": "M:\\My Drive\\WeatherStation\\OV-GeoAI-v3\\reports\\dissertation_assets\\tables\\Table3_Friedman_Nemenyi_Ranks.tex",
+      "rows": 10
+    },
+    {
+      "name": "Table4_Diebold_Mariano_Pvalues",
+      "csv": "M:\\My Drive\\WeatherStation\\OV-GeoAI-v3\\reports\\dissertation_assets\\tables\\Table4_Diebold_Mariano_Pvalues.csv",
+      "tex": "M:\\My Drive\\WeatherStation\\OV-GeoAI-v3\\reports\\dissertation_assets\\tables\\Table4_Diebold_Mariano_Pvalues.tex",
+      "rows": 10
+    },
+    {
+      "name": "Table5_CMIP6_Migration_2020_2150",
+      "csv": "M:\\My Drive\\WeatherStation\\OV-GeoAI-v3\\reports\\dissertation_assets\\tables\\Table5_CMIP6_Migration_2020_2150.csv",
+      "tex": "M:\\My Drive\\WeatherStation\\OV-GeoAI-v3\\reports\\dissertation_assets\\tables\\Table5_CMIP6_Migration_2020_2150.tex",
+      "rows": 20
+    },
+    {
+      "name": "Table6_SHAP_Feature_Importance",
+      "csv": "M:\\My Drive\\WeatherStation\\OV-GeoAI-v3\\reports\\dissertation_assets\\tables\\Table6_SHAP_Feature_Importance.csv",
+      "tex": "M:\\My Drive\\WeatherStation\\OV-GeoAI-v3\\reports\\dissertation_assets\\tables\\Table6_SHAP_Feature_Importance.tex",
+      "rows": 20
+    },
+    {
+      "name": "Table7_Lab_Thermal_Calibration",
+      "csv": "M:\\My Drive\\WeatherStation\\OV-GeoAI-v3\\reports\\dissertation_assets\\tables\\Table7_Lab_Thermal_Calibration.csv",
+      "tex": "M:\\My Drive\\WeatherStation\\OV-GeoAI-v3\\reports\\dissertation_assets\\tables\\Table7_Lab_Thermal_Calibration.tex",
+      "rows": 7
+    },
+    {
+      "name": "Table8_Spatial_Block_CV",
+      "csv": "M:\\My Drive\\WeatherStation\\OV-GeoAI-v3\\reports\\dissertation_assets\\tables\\Table8_Spatial_Block_CV.csv",
+      "tex": "M:\\My Drive\\WeatherStation\\OV-GeoAI-v3\\reports\\dissertation_assets\\tables\\Table8_Spatial_Block_CV.tex",
+      "rows": 36
+    },
+    {
+      "name": "Table9_Project84_Clinical_Cascade",
+      "csv": "M:\\My Drive\\WeatherStation\\OV-GeoAI-v3\\reports\\dissertation_assets\\tables\\Table9_Project84_Clinical_Cascade.csv",
+      "tex": "M:\\My Drive\\WeatherStation\\OV-GeoAI-v3\\reports\\dissertation_assets\\tables\\Table9_Project84_Clinical_Cascade.tex",
+      "rows": 35
+    }
+  ],
+  "zip_bundle": "M:\\My Drive\\WeatherStation\\OV-GeoAI-v3\\reports\\dissertation_assets\\OV_GeoAI_v3_Dissertation_Assets_Bundle.zip"
+}

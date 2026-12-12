@@ -1,0 +1,33 @@
+# Local API keys, secrets, and runtime caches (NEVER commit)
+config/weather_api.yaml
+.streamlit/secrets.toml
+data/processed/live_weather_cache.json
+.env
+
+# Oversized GitHub (>100 MB) artifact & heavy non-web archives
+models/artifacts/m2d_rf.joblib
+models/backups/
+data/ingested/
+reports/OV_GeoAI_v3_Full_Research_Report_*.docx
+reports/full_research/lit_tmp/
+reports/dissertation_assets/OV_GeoAI_v3_Dissertation_Assets_Bundle.zip
+
+# Excluded raw clinical assets & training scratch logs
+reports/dissertation_assets/figures/Fig09_Project84*
+reports/dissertation_assets/tables/Table9_Project84*
+data/processed/*project84*
+data/processed/*cascap*
+catboost_info/
+docs/ui_prototype_terminal_mockup.html
+reports/full_research/
+
+# Python / OS / IDE artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+.licenses/
+desktop.ini
+Thumbs.db
+.DS_Store

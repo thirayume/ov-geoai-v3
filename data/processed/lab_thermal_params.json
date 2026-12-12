@@ -1,0 +1,297 @@
+{
+  "source_lab_dir": "M:\\My Drive\\WeatherStation\\OV-Climate-Thesis\\data\\raw\\lab",
+  "snail_mortality": {
+    "model": "exp_mortality",
+    "formula": "mu_s(T) = a * exp(b * (T - t_ref))",
+    "t_ref": 28.0,
+    "a": 0.001071,
+    "b": 0.426923,
+    "a_zero": 6.888777669565288e-09,
+    "r2": 0.9605,
+    "rmse": 0.011479,
+    "n_obs_total": 3195,
+    "n_obs_alive_used": 3154,
+    "n_temps": 7,
+    "observed_by_temp": [
+      {
+        "temp_c": 16.0,
+        "n_obs_alive": 567,
+        "max_day_alive": 205,
+        "mu_pooled": 0.011034,
+        "mu_cohort_mean": 0.011673,
+        "n_cohorts": 3
+      },
+      {
+        "temp_c": 20.0,
+        "n_obs_alive": 711,
+        "max_day_alive": 254,
+        "mu_pooled": 0.01098,
+        "mu_cohort_mean": 0.010796,
+        "n_cohorts": 3
+      },
+      {
+        "temp_c": 24.0,
+        "n_obs_alive": 620,
+        "max_day_alive": 211,
+        "mu_pooled": 0.01314,
+        "mu_cohort_mean": 0.013155,
+        "n_cohorts": 3
+      },
+      {
+        "temp_c": 28.0,
+        "n_obs_alive": 491,
+        "max_day_alive": 179,
+        "mu_pooled": 0.012832,
+        "mu_cohort_mean": 0.013047,
+        "n_cohorts": 3
+      },
+      {
+        "temp_c": 32.0,
+        "n_obs_alive": 343,
+        "max_day_alive": 123,
+        "mu_pooled": 0.023181,
+        "mu_cohort_mean": 0.023153,
+        "n_cohorts": 3
+      },
+      {
+        "temp_c": 36.0,
+        "n_obs_alive": 377,
+        "max_day_alive": 158,
+        "mu_pooled": 0.023201,
+        "mu_cohort_mean": 0.024762,
+        "n_cohorts": 3
+      },
+      {
+        "temp_c": 40.0,
+        "n_obs_alive": 45,
+        "max_day_alive": 15,
+        "mu_pooled": 0.180465,
+        "mu_cohort_mean": 0.180465,
+        "n_cohorts": 3
+      }
+    ],
+    "notes": "Fitted on all N_alive > 0 daily trajectory rows (fixes V1 -log(0)=Inf bug)."
+  },
+  "snail_infection_fs": {
+    "model": "briere_normalized_28C",
+    "formula": "f_s(T) = Briere(T; c, t0, tm) / Briere(28; c, t0, tm)",
+    "c": 4.918957978710804e-06,
+    "t0": 15.8,
+    "tm": 46.0,
+    "t_ref": 28.0,
+    "briere_at_28": 0.00712897722197482,
+    "r2": 0.6462,
+    "rmse": 0.00302,
+    "n_obs_total": 7,
+    "n_temps": 7,
+    "observed": [
+      {
+        "temp_c": 16.0,
+        "beta_s_obs": 0.00174
+      },
+      {
+        "temp_c": 20.0,
+        "beta_s_obs": 0.002862
+      },
+      {
+        "temp_c": 24.0,
+        "beta_s_obs": 0.004153
+      },
+      {
+        "temp_c": 28.0,
+        "beta_s_obs": 0.004823
+      },
+      {
+        "temp_c": 32.0,
+        "beta_s_obs": 0.005247
+      },
+      {
+        "temp_c": 36.0,
+        "beta_s_obs": 0.0173
+      },
+      {
+        "temp_c": 40.0,
+        "beta_s_obs": 0.01078
+      }
+    ]
+  },
+  "snail_aestivation": {
+    "model": "dual_logistic",
+    "formula": "p_dormant(T) = 1 - (1 - logistic_inc(T; k_high, t50_high)) * (1 - logistic_dec(T; k_low, t50_low))",
+    "water_temp": {
+      "k_high": 1.9413,
+      "t50_high": 28.103,
+      "r2_high": 0.9525,
+      "rmse_high": 0.0827,
+      "k_low": 0.8966,
+      "t50_low": 19.1666,
+      "r2_low": 0.9833,
+      "rmse_low": 0.0457
+    },
+    "air_temp": {
+      "k_high": 1.1897,
+      "t50_high": 30.0742,
+      "r2_high": 0.9586,
+      "rmse_high": 0.0772,
+      "k_low": 0.7731,
+      "t50_low": 20.053,
+      "r2_low": 0.9894,
+      "rmse_low": 0.0364
+    },
+    "n_obs_total": 19,
+    "n_temps": 19,
+    "r2": 0.974,
+    "rmse": 0.0568,
+    "notes": "Separates Response_domain High (heat aestivation) and Low (cold torpor); fits both water and air temp."
+  },
+  "snail_hatching": {
+    "model": "gaussian_tpc",
+    "formula": "hatching(T) = h_max * exp(-0.5 * ((T - t_opt) / sigma)^2)",
+    "h_max": 0.05,
+    "t_opt": 16.0,
+    "sigma": 6.0,
+    "r2": -2.8776,
+    "rmse": 0.0148,
+    "n_obs_total": 1888,
+    "n_temps": 7,
+    "observed_by_temp": [
+      {
+        "temp_c": 16.0,
+        "n_snails": 90,
+        "mean_cum_hatch": 0.0273
+      },
+      {
+        "temp_c": 20.0,
+        "n_snails": 90,
+        "mean_cum_hatch": 0.0108
+      },
+      {
+        "temp_c": 24.0,
+        "n_snails": 90,
+        "mean_cum_hatch": 0.0186
+      },
+      {
+        "temp_c": 28.0,
+        "n_snails": 90,
+        "mean_cum_hatch": 0.0152
+      },
+      {
+        "temp_c": 32.0,
+        "n_snails": 90,
+        "mean_cum_hatch": 0.007
+      },
+      {
+        "temp_c": 36.0,
+        "n_snails": 90,
+        "mean_cum_hatch": 0.0071
+      },
+      {
+        "temp_c": 40.0,
+        "n_snails": 90,
+        "mean_cum_hatch": 0.004
+      }
+    ]
+  },
+  "snail_recruitment_agdd": {
+    "model": "agdd_thermal_recruitment",
+    "tb_c": 16.0,
+    "agdd_onset_c_days": 142.95,
+    "agdd_peak_c_days": 1831.75,
+    "peak_count_f1": 34.0,
+    "mean_count_f1": 6.192,
+    "tavg_opt_c": 30.214,
+    "tavg_sd_c": 3.447,
+    "r2": -3.4476,
+    "rmse": 0.4848,
+    "n_obs_total": 349,
+    "n_temps": 17
+  },
+  "fish_infection": {
+    "model": "briere",
+    "formula": "beta_sf(T) = k * T * (T - t0) * sqrt(max(tm - T, 0))",
+    "k": 5.258323431278097e-05,
+    "t0": 15.0867,
+    "tm": 44.0,
+    "r2": 0.6205,
+    "rmse": 0.025822,
+    "n_obs_total": 200,
+    "n_temps": 4,
+    "observed_by_temp": [
+      {
+        "temp_c": 16.0,
+        "n_fish": 50,
+        "mean_metacercariae": 1.48,
+        "infection_prev": 0.22,
+        "beta_sf_obs": 0.030047
+      },
+      {
+        "temp_c": 24.0,
+        "n_fish": 50,
+        "mean_metacercariae": 0.62,
+        "infection_prev": 0.28,
+        "beta_sf_obs": 0.012478
+      },
+      {
+        "temp_c": 28.0,
+        "n_fish": 50,
+        "mean_metacercariae": 3.38,
+        "infection_prev": 0.46,
+        "beta_sf_obs": 0.069993
+      },
+      {
+        "temp_c": 32.0,
+        "n_fish": 50,
+        "mean_metacercariae": 5.72,
+        "infection_prev": 0.74,
+        "beta_sf_obs": 0.12149
+      }
+    ],
+    "notes": "Excluded 25 C uninfected control group before Briere fitting."
+  },
+  "fish_mortality": {
+    "model": "u_shaped_mortality",
+    "formula": "mu_f_lab(T) = mu_min + c_cold * max(t_opt - T, 0)^2 + c_hot * max(T - t_opt, 0)^2",
+    "mu_min": 0.091334,
+    "c_cold": 0.003353,
+    "c_hot": 0.001775,
+    "t_opt": 26.6113,
+    "mu_f_ref_28": 0.094756,
+    "r2": 0.9961,
+    "rmse": 0.008975,
+    "n_obs_total": 133,
+    "n_temps": 5,
+    "observed_by_temp": [
+      {
+        "temp_c": 16.0,
+        "n_obs_alive": 5,
+        "max_day_alive": 5,
+        "mu_f_lab_per_day": 0.468557
+      },
+      {
+        "temp_c": 24.0,
+        "n_obs_alive": 26,
+        "max_day_alive": 26,
+        "mu_f_lab_per_day": 0.126162
+      },
+      {
+        "temp_c": 25.0,
+        "n_obs_alive": 38,
+        "max_day_alive": 38,
+        "mu_f_lab_per_day": 0.084498
+      },
+      {
+        "temp_c": 28.0,
+        "n_obs_alive": 34,
+        "max_day_alive": 34,
+        "mu_f_lab_per_day": 0.098985
+      },
+      {
+        "temp_c": 32.0,
+        "n_obs_alive": 30,
+        "max_day_alive": 30,
+        "mu_f_lab_per_day": 0.142581
+      }
+    ],
+    "notes": "Normalized by mu_f_ref_28 in coupled ODE to scale wild Cyprinid mortality (1/365 d^-1)."
+  }
+}

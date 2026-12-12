@@ -1,0 +1,41 @@
+\begin{table}[htbp]
+\centering
+\caption{5-Fold Spatial Block Cross-Validation and Endemic Province Holdout}
+\label{tab:spatial_cv}
+\begin{tabular}{lrrrrrr}
+\hline
+split & model & n\_val\_provinces & n\_val\_rows & RMSE & MAE & R2 \\
+\hline
+GroupKFold\_1 & M0\_CoupledODE & 16 & 2784 & 0.1110 & 0.0948 & 0.3703 \\
+GroupKFold\_1 & M1\_SpatialGAM & 16 & 2784 & 0.0165 & 0.0123 & 0.9860 \\
+GroupKFold\_1 & M2a\_LightGBM & 16 & 2784 & 0.0152 & 0.0114 & 0.9882 \\
+GroupKFold\_1 & M2b\_XGBoost & 16 & 2784 & 0.0156 & 0.0118 & 0.9875 \\
+GroupKFold\_1 & M2c\_CatBoost & 16 & 2784 & 0.0161 & 0.0120 & 0.9868 \\
+GroupKFold\_1 & M5\_PI\_GeoAI\_Ensemble & 16 & 2784 & 0.0186 & 0.0151 & 0.9823 \\
+GroupKFold\_2 & M0\_CoupledODE & 16 & 2784 & 0.1330 & 0.1153 & 0.4859 \\
+GroupKFold\_2 & M1\_SpatialGAM & 16 & 2784 & 0.0124 & 0.0090 & 0.9955 \\
+GroupKFold\_2 & M2a\_LightGBM & 16 & 2784 & 0.0128 & 0.0100 & 0.9952 \\
+GroupKFold\_2 & M2b\_XGBoost & 16 & 2784 & 0.0134 & 0.0103 & 0.9948 \\
+GroupKFold\_2 & M2c\_CatBoost & 16 & 2784 & 0.0142 & 0.0103 & 0.9942 \\
+GroupKFold\_2 & M5\_PI\_GeoAI\_Ensemble & 16 & 2784 & 0.0241 & 0.0200 & 0.9831 \\
+GroupKFold\_3 & M0\_CoupledODE & 15 & 2610 & 0.1266 & 0.1095 & 0.4445 \\
+GroupKFold\_3 & M1\_SpatialGAM & 15 & 2610 & 0.0187 & 0.0130 & 0.9878 \\
+GroupKFold\_3 & M2a\_LightGBM & 15 & 2610 & 0.0165 & 0.0123 & 0.9906 \\
+GroupKFold\_3 & M2b\_XGBoost & 15 & 2610 & 0.0191 & 0.0131 & 0.9874 \\
+GroupKFold\_3 & M2c\_CatBoost & 15 & 2610 & 0.0173 & 0.0123 & 0.9896 \\
+GroupKFold\_3 & M5\_PI\_GeoAI\_Ensemble & 15 & 2610 & 0.0220 & 0.0177 & 0.9833 \\
+GroupKFold\_4 & M0\_CoupledODE & 15 & 2610 & 0.1355 & 0.1177 & 0.3851 \\
+GroupKFold\_4 & M1\_SpatialGAM & 15 & 2610 & 0.0156 & 0.0117 & 0.9918 \\
+GroupKFold\_4 & M2a\_LightGBM & 15 & 2610 & 0.0136 & 0.0101 & 0.9938 \\
+GroupKFold\_4 & M2b\_XGBoost & 15 & 2610 & 0.0140 & 0.0104 & 0.9934 \\
+GroupKFold\_4 & M2c\_CatBoost & 15 & 2610 & 0.0146 & 0.0101 & 0.9928 \\
+GroupKFold\_4 & M5\_PI\_GeoAI\_Ensemble & 15 & 2610 & 0.0238 & 0.0194 & 0.9811 \\
+GroupKFold\_5 & M0\_CoupledODE & 15 & 2610 & 0.1452 & 0.1327 & 0.5853 \\
+GroupKFold\_5 & M1\_SpatialGAM & 15 & 2610 & 0.0173 & 0.0127 & 0.9941 \\
+GroupKFold\_5 & M2a\_LightGBM & 15 & 2610 & 0.0161 & 0.0124 & 0.9949 \\
+GroupKFold\_5 & M2b\_XGBoost & 15 & 2610 & 0.0167 & 0.0129 & 0.9945 \\
+GroupKFold\_5 & M2c\_CatBoost & 15 & 2610 & 0.0156 & 0.0108 & 0.9952 \\
+GroupKFold\_5 & M5\_PI\_GeoAI\_Ensemble & 15 & 2610 & 0.0262 & 0.0220 & 0.9865 \\
+\hline
+\end{tabular}
+\end{table}
